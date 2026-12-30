@@ -1,5 +1,7 @@
 package com.example.demo;
 
+import java.util.HashMap;
+import java.util.Hashtable;
 import java.util.stream.Stream;
 
 public class StreamDemo {
@@ -15,6 +17,9 @@ public class StreamDemo {
 		// Output so far: ONLY "Pipeline created!" — filter hasn't run at all!
 
 		pipeline.count(); // Terminal op triggers execution NOW
+		
+		
+		Hashtable ht;
 	}
 
 }
