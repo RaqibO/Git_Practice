@@ -21,6 +21,8 @@ public class StreamDemo {
 		
 		
 		Map<Integer,String> ht = new HashMap<>();
+		
+		//added new comment
 	}
 
 }
