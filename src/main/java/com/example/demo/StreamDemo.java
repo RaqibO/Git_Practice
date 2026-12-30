@@ -2,6 +2,7 @@ package com.example.demo;
 
 import java.util.HashMap;
 import java.util.Hashtable;
+import java.util.Map;
 import java.util.stream.Stream;
 
 public class StreamDemo {
@@ -19,7 +20,7 @@ public class StreamDemo {
 		pipeline.count(); // Terminal op triggers execution NOW
 		
 		
-		Hashtable ht;
+		Map<Integer,String> ht = new HashMap<>();
 	}
 
 }
